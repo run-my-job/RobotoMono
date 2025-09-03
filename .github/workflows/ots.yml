@@ -1,18 +1,10 @@
 name: OpenType Sanitizer tests
 
-on:
-  push:
-    branches: [main]
-    tags: ["*"]
-  pull_request:
-    types: [opened, synchronize, reopened]
-  release:
-    # A release, pre-release, or draft of a release was published
-    types: [published]
+on: push
 
 jobs:
   opentype-sanitizer:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: OpenType Sanitizer tests
     steps:
       - name: Check out source repository
